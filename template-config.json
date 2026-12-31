@@ -11,7 +11,7 @@
         "restartPolicyMaxRetries": 10
       },
       "source": {
-        "image": "infiniflow/ragflow:v0.27.2"
+        "image": "infiniflow/ragflow:v0.27.3"
       },
       "networking": {
         "serviceDomains": {
